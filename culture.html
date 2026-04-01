@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Immerse yourself in Turkmen culture, featuring Akhal-Teke horses, intricate carpet weaving, and iconic delicacies.">
+    <title>Turkmen Culture & Delicacies | TurkmenExplorer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#0f172a',
+                        card: '#1e293b',
+                        accent: '#fbbf24', // Gold
+                        accentHover: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-300 font-sans min-h-screen flex flex-col selection:bg-accent selection:text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-2xl font-heading font-extrabold text-white tracking-wide">
+                <span class="text-accent">Turkmen</span>Explorer
+            </a>
+            <div class="hidden md:flex gap-8 items-center text-sm font-medium tracking-wide">
+                <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="culture.html" class="text-accent border-b border-accent pb-1">Culture</a>
+                <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            </div>
+            <div class="md:hidden flex gap-4 text-xs font-semibold uppercase tracking-wider">
+                <a href="index.html" class="hover:text-accent">Home</a>
+                <a href="about.html" class="hover:text-accent">About</a>
+                <a href="destinations.html" class="hover:text-accent">Visit</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="pt-32 pb-16 px-6 relative bg-[#121c32]">
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-heading font-extrabold text-white mb-6">Turkmen <span class="text-accent">Culture</span></h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto font-light">
+                A rich nomadic legacy visible in their world-famous horses, intricate artistry, and hearty cuisine.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow px-6 md:px-12 py-16 max-w-7xl mx-auto w-full">
+        
+        <!-- Heritage Section (Flex) -->
+        <section class="mb-24">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/2 space-y-8">
+                    <div>
+                        <h2 class="text-2xl font-heading font-bold text-white mb-3">Nomadic Roots</h2>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            Turkmen culture has deeply rooted nomadic origins that remain a profound source of national pride. Traditional values emphasize extreme hospitality and respect for elders, principles carried down from ancient tribal days traversing the harsh desert landscapes.
+                        </p>
+                    </div>
+                    <div class="pl-6 border-l-2 border-accent">
+                        <h2 class="text-2xl font-heading font-bold text-white mb-3">Akhal-Teke Horses</h2>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            Revered as the national emblem, the Akhal-Teke is one of the oldest equestrian breeds in the world. Famous for their endurance, speed, and distinctive metallic "golden" sheen, these horses are deeply woven into the country's identity.
+                        </p>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-heading font-bold text-white mb-3">Carpet Weaving</h2>
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            Perhaps the most iconic visual representation of Turkmenistan is its intricate carpet weaving. Characterized by detailed geometric patterns (göls), these red-dominated, handcrafted carpets are recognized globally for their exceptional quality and carry deep tribal significance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Artistic Grid right side -->
+                <div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="bg-card rounded-2xl h-48 border border-slate-700/50 flex flex-col items-center justify-center p-6 text-center shadow-lg">
+                        <svg class="w-10 h-10 text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path></svg>
+                        <span class="font-heading font-semibold text-white">Tribal Göls</span>
+                        <span class="text-xs text-slate-500 mt-1">Carpet Emblems</span>
+                    </div>
+                    <div class="bg-accent/10 rounded-2xl h-48 border border-accent/20 flex flex-col items-center justify-center p-6 text-center shadow-lg transform translate-y-6">
+                        <svg class="w-10 h-10 text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span class="font-heading font-semibold text-white">Golden Mounts</span>
+                        <span class="text-xs text-slate-500 mt-1">Akhal-Teke Sheen</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delicacies Section (Grid) -->
+        <section class="border-t border-slate-800 pt-16">
+            <div class="flex items-center justify-center mb-12">
+                <div class="h-px bg-slate-800 flex-grow max-w-[100px]"></div>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mx-6">Famous Delicacies</h2>
+                <div class="h-px bg-slate-800 flex-grow max-w-[100px]"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Plov Card (Feature Image) -->
+                <div class="bg-card rounded-2xl overflow-hidden border border-slate-700/80 hover:border-accent/50 transition-colors shadow-lg group lg:col-span-2">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://www.mircorp.com/wp-content/uploads/2025/04/IMG_9576.jpg" alt="Rich Plov Dish" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-heading font-semibold text-white mb-2">Plov</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            The undisputed king of meals in Central Asia. Turkmen Plov is a hearty, slow-cooked masterpiece of rice, tender lamb, sweet carrots, and rich oils. Consumed almost daily, it is the centerpiece of both family gatherings and monumental celebrations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Shurpa -->
+                <div class="bg-card rounded-2xl border border-slate-700/80 hover:border-slate-500 p-6 flex flex-col transition-colors shadow-lg">
+                    <div class="w-12 h-12 bg-[#121c32] rounded-full flex items-center justify-center text-orange-400 mb-4 border border-slate-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-heading font-semibold text-white mb-2">Shurpa</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-auto">
+                        A deeply rich, spicy soup bursting with slow-boiled mutton, potatoes, tomatoes, and vegetables. Packed with nutrition for traversing the cold desert nights.
+                    </p>
+                </div>
+
+                <!-- Manti & Green Tea -->
+                <div class="bg-card rounded-2xl border border-slate-700/80 hover:border-slate-500 p-6 flex flex-col transition-colors shadow-lg">
+                    <div class="w-12 h-12 bg-[#121c32] rounded-full flex items-center justify-center text-green-400 mb-4 border border-slate-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-heading font-semibold text-white mb-2">Manti & Gök Çay</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-auto">
+                        Large, savory dough pockets stuffed with minced meat and onions. Washed down exclusively with green tea (*gök çay*), the staple beverage poured at every encounter.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto bg-[#0a0f1c] border-t border-slate-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-white font-heading font-bold text-xl flex items-center">
+                <span class="text-accent mr-1">Turkmen</span>Explorer
+            </div>
+            <nav class="flex gap-6 text-sm text-slate-500">
+                <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            </nav>
+            <p class="text-slate-600 text-sm">© 2026 TurkmenExplorer. Crafted for educational purposes.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

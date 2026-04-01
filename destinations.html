@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Turkmenistan's five must-go tourist destinations including the Gates of Hell, Ashgabat, Ancient Merv, Nisa Fortress, and Yangykala Canyon.">
+    <title>Top Destinations | TurkmenExplorer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#0f172a',
+                        card: '#1e293b',
+                        accent: '#fbbf24',
+                        accentHover: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <style>
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-slate-300 font-sans min-h-screen flex flex-col selection:bg-accent selection:text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+            <a href="index.html"
+                class="flex items-center gap-2 text-2xl font-heading font-extrabold text-white tracking-wide">
+                <span class="text-accent">Turkmen</span>Explorer
+            </a>
+            <div class="hidden md:flex gap-8 items-center text-sm font-medium tracking-wide">
+                <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="culture.html" class="hover:text-accent transition-colors">Culture</a>
+                <a href="destinations.html" class="text-accent border-b border-accent pb-1">Destinations</a>
+            </div>
+            <div class="md:hidden flex gap-4 text-xs font-semibold uppercase tracking-wider">
+                <a href="index.html" class="hover:text-accent">Home</a>
+                <a href="about.html" class="hover:text-accent">About</a>
+                <a href="culture.html" class="hover:text-accent">Culture</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="pt-32 pb-12 px-6 relative bg-dark border-b border-slate-800">
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            <span class="text-accent uppercase tracking-widest text-sm font-bold block mb-3">Our Recommendations</span>
+            <h1 class="text-4xl md:text-6xl font-heading font-extrabold text-white mb-6">Five Must-Go <span
+                    class="text-accent">Places</span></h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto font-light">
+                Explore the most awe-inspiring landscapes and deeply historical ruins scattered across Turkmenistan.
+                Here is why you must visit.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content & CSS Grid Gallery -->
+    <main class="flex-grow px-6 md:px-12 py-16 max-w-[1400px] mx-auto w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 auto-rows-[450px]">
+
+            <!-- 1. Darvaza Gas Crater (Span 2 cols on Desktop) -->
+            <article class="relative group rounded-3xl overflow-hidden shadow-2xl md:col-span-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Darvasa_gas_crater_panorama_crop.jpg"
+                    alt="Burning Darvaza Gas Crater in the desert"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter brightness-75 group-hover:brightness-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                <div
+                    class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:-translate-y-2 transition-transform duration-500">
+                    <h2 class="text-3xl font-heading font-bold text-white mb-2">Darvaza Gas Crater</h2>
+                    <p
+                        class="text-slate-300 text-sm leading-relaxed max-w-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                        <strong class="text-accent">Why Go:</strong> Known worldwide as the "Gates of Hell", this is a
+                        mesmerizing burning crater located right in the middle of the Karakum desert. An absolutely
+                        totally unique sight that cannot be found anywhere else on the planet, best viewed at night
+                        below the stars.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 2. Ashgabat -->
+            <article class="relative group rounded-3xl overflow-hidden shadow-2xl">
+                <img src="https://cdn.theatlantic.com/thumbor/LQ_V8cVj1MzGAp3KlVSJWCL8s9c=/1200x803/media/img/photo/2013/06/the-city-of-white-marble-ashgabat-turkmenistan/a01_hgabat07/original.jpg"
+                    alt="White marble cityscape of Ashgabat"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter brightness-75 group-hover:brightness-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                <div
+                    class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:-translate-y-2 transition-transform duration-500">
+                    <h2 class="text-3xl font-heading font-bold text-white mb-2">Ashgabat</h2>
+                    <p
+                        class="text-slate-300 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                        <strong class="text-accent">Why Go:</strong> The capital city is famous for holding several
+                        Guinness World Records for its striking white-marble architecture and colossal golden monuments.
+                        A surreal, futuristic urban oasis.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 3. Ancient Merv -->
+            <article class="relative group rounded-3xl overflow-hidden shadow-2xl">
+                <img src="https://archaeology.org/wp-content/uploads/2024/03/OTG_Merv-2048x1365.jpg"
+                    alt="Ruins of Ancient Merv"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter brightness-75 group-hover:brightness-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                <div
+                    class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:-translate-y-2 transition-transform duration-500">
+                    <h2 class="text-3xl font-heading font-bold text-white mb-2">Ancient Merv</h2>
+                    <p
+                        class="text-slate-300 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                        <strong class="text-accent">Why Go:</strong> Once one of the largest and oldest oasis cities
+                        along the ancient Silk Road. It is perfect for history enthusiasts wanting to witness the
+                        monumental ancient ruins of a bygone era.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 4. Yangykala Canyon (Span 2 cols on Desktop, bottom left) -->
+            <article
+                class="relative group rounded-3xl overflow-hidden shadow-2xl md:col-span-2 lg:col-span-1 border border-slate-700/50">
+                <img src="https://heroesofadventure.com/wp-content/uploads/2019/07/1920x840-1170x400.jpg"
+                    alt="Dramatic colorful rock formations of Yangykala Canyon"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter brightness-75 group-hover:brightness-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                <div
+                    class="absolute bottom-0 left-0 p-8 w-full transform translate-y-6 group-hover:-translate-y-2 transition-transform duration-500">
+                    <h2 class="text-3xl font-heading font-bold text-white mb-2">Yangykala Canyon</h2>
+                    <p
+                        class="text-slate-300 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                        <strong class="text-accent">Why Go:</strong> Offers sweeping, dramatic, and vivid colorful rock
+                        formations (pinks, reds, and yellows) standing tall in the desert landscape. It is undoubtedly
+                        the absolute best spot for nature photography.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 5. Nisa Fortress (Span 1 or 2 depending on layout) -->
+            <article class="relative group rounded-3xl overflow-hidden shadow-2xl lg:col-span-1">
+                <img src="https://trvlland.com/wp-content/uploads/2024/11/turkmenistan_from-ashgabat-18km_nisa-fortress.jpg"
+                    alt="Archaeological ruins of Nisa Fortress"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 filter brightness-75 group-hover:brightness-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                <div
+                    class="absolute bottom-0 left-0 p-8 w-full transform translate-y-6 group-hover:-translate-y-2 transition-transform duration-500">
+                    <h2 class="text-3xl font-heading font-bold text-white mb-2">Nisa Fortress</h2>
+                    <p
+                        class="text-slate-300 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                        <strong class="text-accent">Why Go:</strong> Incredible ancient archaeological ruins of a major
+                        city of the Parthian Empire. Designated as a UNESCO World Heritage site, offering profound
+                        insights into ancient empires.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Call to action -->
+    <section class="max-w-4xl mx-auto text-center px-6 py-16 mb-12">
+        <h2 class="text-3xl font-heading font-bold text-white mb-4">Ready to start your adventure?</h2>
+        <p class="text-slate-400 mb-8 max-w-xl mx-auto">Experience the enigmatic culture and stunning landscapes of
+            Turkmenistan firsthand.</p>
+        <a href="index.html"
+            class="inline-block px-8 py-3 bg-accent hover:bg-accentHover text-dark font-bold rounded-full transition-transform hover:-translate-y-1 shadow-[0_4px_15px_rgba(251,191,36,0.2)]">
+            Back to Home
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-auto bg-[#0a0f1c] border-t border-slate-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-white font-heading font-bold text-xl flex items-center">
+                <span class="text-accent mr-1">Turkmen</span>Explorer
+            </div>
+            <nav class="flex gap-6 text-sm text-slate-500">
+                <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="culture.html" class="hover:text-accent transition-colors">Culture</a>
+            </nav>
+            <p class="text-slate-600 text-sm">© 2026 TurkmenExplorer. Crafted for educational purposes.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

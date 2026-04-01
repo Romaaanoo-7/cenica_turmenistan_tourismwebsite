@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Turkmenistan - Explore the Karakum Desert, ancient Silk Road cities, and the white-marble capital of Ashgabat.">
+    <title>Turkmenistan Tourism | Discover The Mystery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#0f172a',
+                        card: '#1e293b',
+                        accent: '#fbbf24', // Gold
+                        accentHover: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-zoom {
+            animation: zoomInOut 25s infinite alternate ease-in-out;
+        }
+        @keyframes zoomInOut {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.15); }
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-300 font-sans min-h-screen flex flex-col selection:bg-accent selection:text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-2xl font-heading font-extrabold text-white tracking-wide">
+                <span class="text-accent">Turkmen</span>Explorer
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8 items-center text-sm font-medium tracking-wide">
+                <a href="index.html" class="text-accent border-b border-accent pb-1">Home</a>
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="culture.html" class="hover:text-accent transition-colors">Culture</a>
+                <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden flex gap-4 text-xs font-semibold uppercase tracking-wider">
+                <a href="about.html" class="hover:text-accent">About</a>
+                <a href="culture.html" class="hover:text-accent">Culture</a>
+                <a href="destinations.html" class="hover:text-accent">Visit</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0 bg-dark">
+            <img src="https://cdn.theatlantic.com/thumbor/LQ_V8cVj1MzGAp3KlVSJWCL8s9c=/1200x803/media/img/photo/2013/06/the-city-of-white-marble-ashgabat-turkmenistan/a01_hgabat07/original.jpg" alt="Aesthetic cityscape of Ashgabat with striking white-marble architecture" class="w-full h-full object-cover hero-zoom opacity-80 mix-blend-luminosity">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark/80 via-dark/40 to-dark"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto flex flex-col items-center mt-16">
+            <span class="text-accent uppercase tracking-[0.3em] text-sm font-bold mb-4 drop-shadow-md">The Heart of Central Asia</span>
+            <h1 class="text-5xl md:text-7xl font-heading font-extrabold text-white leading-tight mb-6 drop-shadow-2xl">
+                Discover The Mystery of <span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-accent to-yellow-200">Turkmenistan</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-2xl font-light drop-shadow-md">
+                Journey through the burning Karakum Desert, explore ancient Silk Road cities, and marvel at the stunning white-marble capital of Ashgabat.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5">
+                <a href="destinations.html" class="px-8 py-3.5 bg-accent hover:bg-accentHover text-dark font-bold rounded-full transition-all hover:-translate-y-1 shadow-[0_4px_20px_rgba(251,191,36,0.3)]">
+                    Explore Destinations
+                </a>
+                <a href="about.html" class="px-8 py-3.5 bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/20 text-white font-bold rounded-full transition-all hover:-translate-y-1">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Features using CSS Grid -->
+    <main class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-slate-800/80">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-white mb-4">Why Visit Turkmenistan?</h2>
+            <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature Card 1 -->
+            <article class="bg-card/40 backdrop-blur-sm p-8 rounded-2xl border border-slate-800 hover:border-accent/40 hover:bg-card transition-all duration-300 group">
+                <div class="w-14 h-14 bg-dark rounded-xl border border-slate-700 flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300 shadow-lg">
+                    <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-heading text-white font-semibold mb-3">Vast Deserts & Oases</h3>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    Experience the striking contrast between the shifting sands of the Karakum Desert—covering over 80% of the country—and lush oasis cities along the ancient Silk Road.
+                </p>
+            </article>
+            
+            <!-- Feature Card 2 -->
+            <article class="bg-card/40 backdrop-blur-sm p-8 rounded-2xl border border-slate-800 hover:border-accent/40 hover:bg-card transition-all duration-300 group delay-75">
+                <div class="w-14 h-14 bg-dark rounded-xl border border-slate-700 flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300 shadow-lg">
+                    <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                </div>
+                <h3 class="text-xl font-heading text-white font-semibold mb-3">Rich Nomadic Heritage</h3>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    Dive into a deeply rooted nomadic culture celebrated through the famous Akhal-Teke horses, intricate traditional carpet weaving, and legendary hospitality.
+                </p>
+            </article>
+            
+            <!-- Feature Card 3 -->
+            <article class="bg-card/40 backdrop-blur-sm p-8 rounded-2xl border border-slate-800 hover:border-accent/40 hover:bg-card transition-all duration-300 group delay-150">
+                <div class="w-14 h-14 bg-dark rounded-xl border border-slate-700 flex items-center justify-center mb-6 group-hover:-translate-y-2 transition-transform duration-300 shadow-lg">
+                    <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                </div>
+                <h3 class="text-xl font-heading text-white font-semibold mb-3">Modern Marvels & Ruins</h3>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    From the surreal burning gas crater of Darvaza to the Guinness World Record-holding marble architectures of Ashgabat, the sights are truly one-of-a-kind.
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto bg-[#0a0f1c] border-t border-slate-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-white font-heading font-bold text-xl flex items-center">
+                <span class="text-accent mr-1">Turkmen</span>Explorer
+            </div>
+            <nav class="flex gap-6 text-sm text-slate-500">
+                <a href="about.html" class="hover:text-accent transition-colors">About</a>
+                <a href="culture.html" class="hover:text-accent transition-colors">Culture</a>
+                <a href="destinations.html" class="hover:text-accent transition-colors">Destinations</a>
+            </nav>
+            <p class="text-slate-600 text-sm">© 2026 TurkmenExplorer. Crafted for educational purposes.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
